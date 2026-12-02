@@ -1,0 +1,25 @@
+{
+ "name": "triz",
+ "short_name": "triz",
+ "description": "От ситуации к идее с минусом и первому шагу",
+ "lang": "ru",
+ "start_url": "/reshatel/app/",
+ "scope": "/reshatel/app/",
+ "display": "standalone",
+ "orientation": "portrait",
+ "background_color": "#f6f4ee",
+ "theme_color": "#f6f4ee",
+ "icons": [
+  {
+   "src": "/reshatel/app/icons/icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png"
+  },
+  {
+   "src": "/reshatel/app/icons/icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "any maskable"
+  }
+ ]
+}
